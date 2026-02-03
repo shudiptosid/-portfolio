@@ -117,6 +117,46 @@ const Contact = () => {
             font-family: var(--font-mono);
             font-size: 0.8rem;
           }
+
+          @media (max-width: 768px) {
+            .contact-section {
+              padding: 4rem 1rem;
+            }
+
+            .title-center {
+              font-size: 2rem;
+            }
+
+            .contact-content p {
+              font-size: 1rem;
+            }
+          }
+
+          @media (max-width: 480px) {
+            .title-center {
+              font-size: 1.75rem;
+            }
+
+            .contact-links {
+              display: flex;
+              flex-direction: column;
+              gap: 0.5rem;
+            }
+
+            .separator {
+              display: none;
+            }
+
+            .email-button {
+              padding: 1rem 1.5rem;
+              font-size: 0.9rem;
+            }
+
+            .social-links {
+              gap: 1.5rem;
+              font-size: 0.85rem;
+            }
+          }
         `}</style>
     </section>
   );

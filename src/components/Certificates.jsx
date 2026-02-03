@@ -382,6 +382,51 @@ const Certificates = () => {
             right: 1rem;
           }
         }
+
+        @media (max-width: 480px) {
+          .certificates-section {
+            padding: 4rem 0;
+          }
+          
+          .cert-stats {
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+          }
+
+          .stat-item {
+            width: 100%;
+            justify-content: center;
+            border-right: none;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+          }
+
+          .stat-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+          }
+
+          .cert-timeline {
+            margin-left: 0;
+            padding-left: 0;
+            border-left: none;
+          }
+
+          .timeline-item {
+            padding-left: 0;
+            margin-bottom: 2rem;
+          }
+
+          .timeline-dot {
+            display: none;
+          }
+
+          .cert-card {
+            margin-left: 0;
+            width: 100%;
+          }
+        }
       `}</style>
     </section>
   );

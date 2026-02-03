@@ -463,6 +463,41 @@ const Hero = () => {
             height: 20px;
           }
         }
+
+        @media (max-width: 480px) {
+          .hero-title {
+            font-size: 2.5rem;
+          }
+          
+          .hero-subtitle {
+            font-size: 1.2rem;
+          }
+
+          .hero-section {
+            padding-top: 5rem;
+            gap: 2rem;
+          }
+
+          .hero-image-wrapper {
+            width: 220px;
+            height: 220px;
+          }
+
+          .hex-frame {
+            width: 190px;
+            height: 190px;
+          }
+
+          .aurora-glow {
+            width: 240px;
+            height: 240px;
+          }
+
+          .cta-button {
+            padding: 0.8rem 1.5rem;
+            font-size: 0.9rem;
+          }
+        }
       `}</style>
     </section>
   );

@@ -1,36 +1,36 @@
 const Experience = () => {
-    return (
-        <section id="experience" className="section experience-section">
-            <h2 className="title">Experience & Education</h2>
+  return (
+    <section id="experience" className="section experience-section">
+      <h2 className="title">Experience & Education</h2>
 
-            <div className="timeline">
+      <div className="timeline">
 
-                {/* Experience Item */}
-                <div className="timeline-item">
-                    <div className="timeline-header">
-                        <h3>Founder & Lead Engineer</h3>
-                        <span className="timeline-date">Aug 2025 – Present</span>
-                    </div>
-                    <h4 className="timeline-org">Circuit Crafters</h4>
-                    <ul className="timeline-details">
-                        <li>Deliver end-to-end IoT and embedded solutions for academic and commercial clients.</li>
-                        <li>Design production-ready firmware for ESP32/ESP8266 and integrate sensors/actuators.</li>
-                        <li>Manage project lifecycle, stakeholder communication, and rapid prototyping.</li>
-                    </ul>
-                </div>
+        {/* Experience Item */}
+        <div className="timeline-item">
+          <div className="timeline-header">
+            <h3>Founder & Lead Engineer</h3>
+            <span className="timeline-date">Aug 2025 – Present</span>
+          </div>
+          <h4 className="timeline-org">Circuit Crafters</h4>
+          <ul className="timeline-details">
+            <li>Deliver end-to-end IoT and embedded solutions for academic and commercial clients.</li>
+            <li>Design production-ready firmware for ESP32/ESP8266 and integrate sensors/actuators.</li>
+            <li>Manage project lifecycle, stakeholder communication, and rapid prototyping.</li>
+          </ul>
+        </div>
 
-                {/* Education Item */}
-                <div className="timeline-item">
-                    <div className="timeline-header">
-                        <h3>B.Tech in Computer Science & Engineering</h3>
-                        <span className="timeline-date">Aug 2021 – Present</span>
-                    </div>
-                    <h4 className="timeline-org">Lovely Professional University, Punjab</h4>
-                </div>
+        {/* Education Item */}
+        <div className="timeline-item">
+          <div className="timeline-header">
+            <h3>B.Tech in Computer Science & Engineering</h3>
+            <span className="timeline-date">Aug 2021 – Present</span>
+          </div>
+          <h4 className="timeline-org">Lovely Professional University, Punjab</h4>
+        </div>
 
-            </div>
+      </div>
 
-            <style>{`
+      <style>{`
           .timeline {
             max-width: 800px;
             border-left: 2px solid var(--border-color);
@@ -108,9 +108,35 @@ const Experience = () => {
                   gap: 0.5rem;
               }
           }
+
+          @media (max-width: 480px) {
+            .timeline {
+              margin-left: 0;
+              padding-left: 20px;
+            }
+
+            .timeline-item::before {
+              left: -26px;
+              width: 10px;
+              height: 10px;
+            }
+
+            .timeline-header h3 {
+              font-size: 1.1rem;
+            }
+
+            .timeline-org {
+              font-size: 0.9rem;
+            }
+
+            .timeline-details li {
+              font-size: 0.9rem;
+              padding-left: 1rem;
+            }
+          }
         `}</style>
-        </section>
-    );
+    </section>
+  );
 };
 
 export default Experience;

@@ -25,20 +25,20 @@ const skillsData = [
   { name: "C++", logo: cppLogo, percentage: 85 },
   { name: "C", logo: cLogo, percentage: 80 },
   { name: "Python", logo: pythonLogo, percentage: 75 },
-  { name: "JavaScript", logo: javascriptLogo, percentage: 70 },
-  { name: "Java", logo: javaLogo, percentage: 65 },
+  { name: "JavaScript", logo: javascriptLogo, percentage: 67 },
+  { name: "Java", logo: javaLogo, percentage: 58 },
   { name: "ESP32", logo: esp32Logo, percentage: 90 },
   { name: "Arduino", logo: arduinoLogo, percentage: 95 },
   { name: "NodeMCU", logo: nodemcuLogo, percentage: 85 },
-  { name: "Raspberry Pi", logo: raspberryLogo, percentage: 70 },
+  { name: "Raspberry Pi", logo: raspberryLogo, percentage: 30 },
   { name: "React", logo: reactLogo, percentage: 75 },
-  { name: "HTML", logo: htmlLogo, percentage: 90 },
+  { name: "HTML", logo: htmlLogo, percentage: 72 },
   { name: "CSS", logo: cssLogo, percentage: 85 },
   { name: "MySQL", logo: mysqlLogo, percentage: 70 },
   { name: "Git", logo: gitLogo, percentage: 80 },
   { name: "VS Code", logo: vscodeLogo, percentage: 95 },
   { name: "Fusion 360", logo: fusion360Logo, percentage: 60 },
-  { name: "KiCAD", logo: kicadLogo, percentage: 75, darkLogo: true },
+  { name: "KiCAD", logo: kicadLogo, percentage: 65, darkLogo: true },
   { name: "Vercel", logo: vercelLogo, percentage: 65, darkLogo: true },
   { name: "Edge Impulse", logo: edgeImpulseLogo, percentage: 70, darkLogo: true },
 ];
@@ -729,12 +729,16 @@ const Skills = () => {
         @media (max-width: 900px) {
           .skills-container {
             flex-direction: column;
-            gap: 3rem;
+            gap: 2rem;
           }
 
           .globe-wrapper {
-            width: 320px;
-            height: 320px;
+            width: 300px;
+            height: 300px;
+          }
+          
+          .globe {
+            transform: scale(0.85);
           }
 
           .skill-node {
@@ -743,15 +747,85 @@ const Skills = () => {
             font-size: 0.65rem;
           }
 
-          .globe-center {
-            width: 70px;
-            height: 70px;
+          .circuit-core {
+            width: 120px;
+            height: 120px;
+          }
+
+          .hex-hub {
+            width: 32px;
+            height: 32px;
           }
 
           .skills-bars {
             max-width: 100%;
             max-height: none;
             padding: 0 1rem;
+          }
+        }
+
+        @media (max-width: 600px) {
+          .globe-wrapper {
+            width: 260px;
+            height: 260px;
+          }
+
+          .globe {
+            transform: scale(0.7);
+          }
+
+          .skill-node {
+            width: 38px;
+            height: 38px;
+            font-size: 0.6rem;
+          }
+
+          .circuit-core {
+            width: 100px;
+            height: 100px;
+          }
+
+          .hex-hub {
+            width: 28px;
+            height: 28px;
+          }
+
+          .hex-inner-glow {
+            width: 14px;
+            height: 14px;
+          }
+
+          .skill-bar-item {
+            gap: 0.3rem;
+          }
+
+          .skill-bar-name {
+            font-size: 0.75rem;
+          }
+
+          .skill-bar-track {
+            height: 6px;
+          }
+        }
+
+        @media (max-width: 400px) {
+          .globe-wrapper {
+            width: 220px;
+            height: 220px;
+          }
+          
+          .globe {
+            transform: scale(0.55);
+          }
+
+          .skill-node {
+            width: 32px;
+            height: 32px;
+            font-size: 0.55rem;
+          }
+
+          .skill-node.dark-logo .skill-logo {
+            padding: 2px;
           }
         }
       `}</style>

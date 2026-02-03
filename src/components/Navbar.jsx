@@ -149,6 +149,16 @@ const Navbar = () => {
             right: 0;
           }
         }
+
+        @media (max-width: 480px) {
+          .nav-container {
+            padding: 0 1.5rem;
+          }
+
+          .logo {
+            font-size: 1.3rem;
+          }
+        }
       `}</style>
     </nav>
   );

@@ -450,14 +450,55 @@ const Projects = () => {
 
           .project-stats {
             gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
           }
 
           .stat-card {
             padding: 0.75rem 1rem;
+            min-width: 140px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .projects-section {
+            padding: 4rem 1rem;
+          }
+
+          .project-stats {
+            flex-direction: column;
+            width: 100%;
+            gap: 0.8rem;
+          }
+
+          .stat-card {
+            width: 100%;
+            justify-content: center;
+          }
+
+          .card-header {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.8rem;
+          }
+
+          .project-meta {
+            width: 100%;
+            justify-content: space-between;
           }
 
           .project-links {
             flex-direction: column;
+            width: 100%;
+          }
+
+          .project-link {
+            justify-content: center;
+            width: 100%;
+          }
+
+          .tech-stack {
+            gap: 0.4rem;
           }
         }
       `}</style>
